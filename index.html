@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#f9f0eb" name="theme-color"/><meta content="Всё началось с одной чашки кофе." name="description"/><title>Побочный эффект одной чашки кофе · LOVE STORY</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--cream:#fffaf5;--paper:#fffdf9;--pink:#f6dce0;--rose:#a44e67;--wine:#653145;--ink:#543947;--muted:#856c78;--lav:#e9e0f3;--peach:#f9dfcb;--shadow:0 22px 65px #6b314325;--radius:28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px;background:#f9f0eb;color:var(--ink);font-family:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;overflow-x:hidden}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}button:focus-visible,input:focus-visible{outline:3px solid #a44e67;outline-offset:4px}h1,h2,h3,p{margin-top:0}h1,h2,.serif{font-family:'Playfair Display',Georgia,serif}h1{font-size:clamp(2.5rem,6vw,5.5rem);line-height:1.12;letter-spacing:-.045em}h2{font-size:clamp(2.1rem,5vw,4.1rem);line-height:1.15;letter-spacing:-.035em}p{line-height:1.75} .eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}.screen{display:none;min-height:100svh;padding:calc(64px + env(safe-area-inset-top)) max(22px,env(safe-area-inset-right)) calc(75px + env(safe-area-inset-bottom)) max(22px,env(safe-area-inset-left));position:relative;isolation:isolate;overflow:hidden}.screen.active{display:flex;flex-direction:column;align-items:center;justify-content:center;animation:screenIn .65s ease both}.screen:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 10% 15%,#f7dfe5 0,transparent 43%),radial-gradient(ellipse at 90% 85%,#e9e1f4 0,transparent 43%),#fff8f2}.screen:nth-of-type(3n):before{background:radial-gradient(ellipse at 85% 10%,#f6d8dc 0,transparent 48%),radial-gradient(ellipse at 10% 90%,#f9e3d0 0,transparent 50%),#fffaf6}.content{width:min(100%,920px);text-align:center;position:relative;z-index:1}.narrow{max-width:690px}.topline{position:fixed;top:0;left:0;width:100%;z-index:30;padding:16px max(20px,env(safe-area-inset-left));display:flex;align-items:center;justify-content:space-between;pointer-events:none}.brand{font-size:.7rem;letter-spacing:.2em;font-weight:700;color:var(--wine);background:#fff9;padding:11px 14px;border-radius:30px;backdrop-filter:blur(8px)}.progress{font-size:.72rem;letter-spacing:.12em;color:var(--wine);background:#fff9;padding:11px 14px;border-radius:30px}.topline>*{pointer-events:auto}.back{align-self:flex-start;border:1px solid #a44e6740;background:#fff9;color:var(--wine);padding:11px 18px;border-radius:99px;margin-bottom:28px;min-height:44px}.btn{border:0;border-radius:99px;background:var(--wine);color:#fff;padding:17px 29px;min-height:56px;font-weight:700;box-shadow:0 12px 28px #65314533;transition:transform .2s,background .2s;max-width:100%}.btn:hover:not(:disabled){transform:translateY(-3px);background:#87435a}.btn.secondary{background:#fff8;color:var(--wine);border:1px solid #b98191;box-shadow:none}.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:30px}.subtitle{color:var(--muted);font-size:clamp(1rem,2vw,1.16rem);max-width:630px;margin:0 auto 24px}.letter-panel{background:linear-gradient(145deg,#fffefa,#fff5ee);border:1px solid #fff;box-shadow:var(--shadow);border-radius:var(--radius);padding:clamp(26px,5vw,54px);margin:20px auto;max-width:680px}.letter-panel p{font-size:1.08rem}.count{margin:32px auto 0;background:#fff9;border:1px solid #eacbd1;border-radius:20px;padding:17px 24px;max-width:460px}.count strong{display:block;font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.2rem,4vw,1.65rem);margin-top:8px;color:var(--wine)}.envelope-wrap{height:205px;width:290px;max-width:85vw;margin:30px auto 22px;perspective:800px;position:relative}.envelope{position:absolute;inset:24px 0 0;background:#f1bfc9;border-radius:8px;box-shadow:0 20px 38px #7e43553b;transition:transform .7s}.envelope:before{content:"";position:absolute;inset:0;background:#e8aebc;clip-path:polygon(0 0,50% 55%,100% 0);transform-origin:top;transition:transform .7s;z-index:3}.envelope:after{content:"";position:absolute;inset:0;background:#f6cbd3;clip-path:polygon(0 100%,50% 40%,100% 100%);z-index:4}.note{position:absolute;left:12%;width:76%;height:80%;top:10%;background:var(--paper);border-radius:5px;display:grid;place-items:center;color:var(--rose);font-family:Georgia,serif;font-size:1.5rem;transition:transform .7s;z-index:2}.seal{position:absolute;top:47%;left:calc(50% - 20px);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:white;z-index:5;box-shadow:0 3px 8px #0002;transition:opacity .3s}.envelope-wrap.open .envelope:before{transform:rotateX(175deg);z-index:1}.envelope-wrap.open .note{transform:translateY(-75px)}.envelope-wrap.open .seal{opacity:0}.photo-card{width:min(340px,82vw);margin:25px auto 30px;aspect-ratio:4/5;perspective:1100px;border:0;background:transparent;padding:0;display:block}.flip-inner{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.7,.2,1)}.flipped .flip-inner{transform:rotateY(180deg)}.flip-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fffefa;border-radius:6px;padding:13px 13px 45px;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;flex-direction:column}.flip-back{transform:rotateY(180deg);background:#fff3ed;padding:25px;color:var(--wine);font-family:'Playfair Display',Georgia,serif;font-size:1.2rem;line-height:1.55}.photo-frame{height:100%;width:100%;position:relative;overflow:hidden;background:linear-gradient(140deg,#e9d5d9,#f9e7d5);display:grid;place-items:center}.photo-frame img{width:100%;height:100%;object-fit:cover;display:block}.placeholder{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;color:#8b6173;font-size:1rem;text-align:center;padding:12px}.placeholder span{font-size:2.5rem}.photo-frame.has-image .placeholder{display:none}.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px;margin:40px auto}.gallery .photo-card{width:100%;aspect-ratio:4/5;margin:0;transform:rotate(var(--tilt,0deg));transition:transform .25s}.gallery .photo-card:hover{transform:rotate(0) translateY(-5px)}.gallery .flip-back{font-size:clamp(.85rem,1.3vw,1.1rem);padding:12px}.gallery .flip-face{padding:9px 9px 32px}.gallery .photo-card:nth-child(1){--tilt:-4deg}.gallery .photo-card:nth-child(2){--tilt:3deg}.gallery .photo-card:nth-child(3){--tilt:-2deg}.gallery .photo-card:nth-child(4){--tilt:4deg}.gallery .photo-card:nth-child(5){--tilt:3deg}.gallery .photo-card:nth-child(6){--tilt:-4deg}.gallery .photo-card:nth-child(7){--tilt:2deg}.hint{color:var(--muted);font-size:.85rem}.paragraphs p{margin:0 0 20px;animation:rise .65s both}.paragraphs p:nth-child(2){animation-delay:.12s}.paragraphs p:nth-child(3){animation-delay:.24s}.paragraphs p:nth-child(4){animation-delay:.36s}.confession{color:#fff}.confession:before{background:radial-gradient(ellipse at 50% 20%,#9d5875 0,transparent 50%),linear-gradient(150deg,#321e35,#61354c 65%,#38253d)!important}.confession .eyebrow,.confession .subtitle{color:#f4d7e1}.confession h1,.confession h2{color:#fff}.confession .back{background:#ffffff20;color:white;border-color:#ffffff60}.confession .btn{background:#f4d7e1;color:#54273e}.glow-heart{font-size:3.4rem;filter:drop-shadow(0 0 25px #f8b2d1);animation:pulse 2.8s ease-in-out infinite;margin-bottom:24px}.confession-lines p{margin:0 0 13px;opacity:0;animation:rise .65s forwards}.confession-lines p:nth-child(2){animation-delay:.35s}.confession-lines p:nth-child(3){animation-delay:.7s}.confession h1{opacity:0;animation:rise .85s 1.1s forwards;text-shadow:0 0 32px #f2acc65e}.confession .final-words{opacity:0;animation:rise .8s 1.5s forwards;max-width:640px;margin:22px auto}.confession .actions{opacity:0;animation:rise .6s 1.8s forwards}.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:32px auto}.choice{display:block;text-align:left;padding:23px 20px;border-radius:22px;border:2px solid #e7cbd3;background:#fffaf8;box-shadow:0 10px 24px #63314512;transition:transform .2s,border .2s,background .2s;min-height:230px;position:relative;color:var(--ink)}.choice:hover{transform:translateY(-3px)}.choice.selected{border-color:var(--rose);background:#fff0f3;box-shadow:0 10px 30px #a44e672e}.choice.selected:after{content:"✓";position:absolute;right:15px;top:15px;border-radius:50%;background:var(--rose);color:white;width:25px;height:25px;display:grid;place-items:center}.choice .icon{font-size:2rem;display:block;margin-bottom:15px}.choice strong{display:block;color:var(--wine);font-family:'Playfair Display',Georgia,serif;font-size:1.32rem;margin-bottom:10px}.choice small{font-size:.88rem;line-height:1.6;display:block}.confirm{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px auto;color:var(--wine);cursor:pointer}.confirm input{width:22px;height:22px;accent-color:var(--rose);flex:none}.status{min-height:28px;color:#9b354f;font-weight:600}.end-message{padding:20px;background:#fff8;border-radius:20px;border:1px solid #e9c9d2;font-family:'Playfair Display',Georgia,serif;font-size:1.3rem;color:var(--wine);margin:24px auto;max-width:540px}.secret{position:absolute;z-index:4;border:0;background:#ffffffaa;color:#a44e67;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;box-shadow:0 5px 18px #a44e6722;font-size:1.25rem;transition:transform .2s}.secret:hover{transform:scale(1.15) rotate(10deg)}.secret.one{right:8%;top:23%}.secret.two{left:7%;bottom:20%}.toast{position:fixed;z-index:100;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,30px);background:#653145;color:white;border-radius:20px;padding:16px 24px;box-shadow:var(--shadow);max-width:min(90vw,440px);width:max-content;text-align:center;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;line-height:1.5}.toast.show{opacity:1;transform:translate(-50%,0)}.ending-decoration{font-size:3rem;letter-spacing:15px;margin:10px auto 25px}.footer-note{font-size:.72rem;color:var(--muted);margin-top:24px}.divider{width:55px;height:1px;background:#b87a90;margin:24px auto}@keyframes screenIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes rise{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:translateY(0)}}@keyframes pulse{50%{transform:scale(1.12)}}@media(max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.choices{grid-template-columns:1fr}.choice{min-height:0;padding:18px 20px}.screen{padding-top:85px}.secret.one{right:3%;top:14%}.secret.two{left:2%;bottom:9%}}@media(max-width:380px){.gallery{gap:14px 9px}.gallery .flip-face{padding:6px 6px 25px}.gallery .flip-back{font-size:.78rem}.brand{font-size:.57rem}.progress{font-size:.63rem}.letter-panel{padding:23px 18px}.secret{width:35px;height:35px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.confession-lines p,.confession h1,.confession .final-words,.confession .actions{opacity:1!important}}
+</style><style>
+/* Fix: flip-inner is a SPAN and must be block-level for width/height to apply.
+   Otherwise its absolutely positioned faces collapse to a narrow strip. */
+.flip-inner{display:block;width:100%;height:100%}
+/* Keep a stable size for the main main photo across browsers. */
+#main-card{height:min(425px,102.5vw);flex-shrink:0}
+/* Gallery cards retain a real box even with absolutely positioned faces. */
+.gallery .photo-card{min-height:150px}
+/* Final adjustments */
+.envelope:not(.unused) .note{clip-path:inset(0 0 0 0)}
+.envelope-wrap:not(.open) .note{visibility:hidden}
+.envelope-wrap.open .note{visibility:visible;transition:transform .7s,visibility 0s}
+.count{max-width:570px}
+.counter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:14px}
+.counter-unit{background:linear-gradient(155deg,#fffdfb,#fbe6e9);border:1px solid #eecbd4;border-radius:15px;padding:12px 3px;box-shadow:0 7px 15px #a44e6710}
+.counter-unit strong{font-size:clamp(1.25rem,4vw,2rem);margin:0;line-height:1.15;font-variant-numeric:tabular-nums}
+.counter-unit span{display:block;font-size:clamp(.65rem,2vw,.82rem);margin-top:6px;color:var(--muted)}
+@media(min-width:761px){.gallery{grid-template-columns:repeat(8,minmax(0,1fr))}.gallery .photo-card{grid-column:span 2}.gallery .photo-card:nth-child(5){grid-column:2/span 2}}
+@media(max-width:760px){.gallery .photo-card:last-child{grid-column:1/-1;width:calc((100% - 12px)/2);justify-self:center}}
+#ending-letter p{margin-bottom:17px;line-height:1.75}
+
+</style><style>
+/* Keep long approved captions readable within the original photo cards. */
+.flip-back{display:block;overflow-y:auto;overscroll-behavior:contain;white-space:pre-line;overflow-wrap:anywhere}
+.gallery .flip-back{font-size:clamp(.82rem,1.2vw,1rem);line-height:1.5;padding:12px}
+.intro-copy p{margin-bottom:10px}
+[hidden]{display:none!important}
+</style></head><body>
+<header class="topline"><span class="brand">LOVE STORY</span><span class="progress" id="progress">01 / 07</span></header>
+<main>
+<section aria-label="Анна, у меня к тебе претензия ☕" class="screen active" data-screen="1"><div class="content narrow"><div class="eyebrow">A little love letter · For Anna</div><h1>Анна, у меня к тебе претензия ☕</h1><p class="subtitle">От: Максима<br/>Тема: Последствия одной чашки кофе</p><div aria-hidden="true" class="envelope-wrap" id="envelope"><div class="envelope"><div class="note">Для Анны ♡</div><div class="seal">♥</div></div></div><div class="intro-copy"><p>14 апреля 2024 года ты просто пришла выпить кофе.</p><p>А я с тех пор не могу спокойно пройти мимо кофеен, моря и даже отдела с печеньем.</p><p>И знаешь что?</p><p>У меня есть доказательства.</p><p>Целых семь.</p></div><div class="actions"><button class="btn" id="open-letter">💌 Посмотреть доказательства</button></div><div class="count"><div class="eyebrow">С момента, когда всё пошло не по плану…</div><div class="counter-grid" id="counter"><div class="counter-unit"><strong id="count-days">0</strong><span id="label-days">дней</span></div><div class="counter-unit"><strong id="count-hours">0</strong><span id="label-hours">часов</span></div><div class="counter-unit"><strong id="count-minutes">0</strong><span id="label-minutes">минут</span></div><div class="counter-unit"><strong id="count-seconds">0</strong><span id="label-seconds">секунд</span></div></div></div></div><button aria-label="Секретная записка" class="secret one" data-secret="0">♥</button></section>
+<section aria-label="Вообще-то у меня был план…" class="screen" data-screen="2"><div class="content narrow"><button class="back" data-back>← Назад</button><div class="eyebrow">Chapter one · The beginning</div><h2>Вообще-то у меня был план…</h2><button aria-label="Перевернуть фотографию Анны и Максима" aria-pressed="false" class="photo-card" id="main-card"><span class="flip-inner"><span class="flip-face"><span class="photo-frame" id="main-frame"><span class="placeholder"><span>♡</span>Анна и Максим</span><img alt="Анна и Максим обнимаются на вечерней городской улице" loading="lazy" src="images/main-couple.jpg" width="1122" height="1402"/></span></span><span class="flip-face flip-back">В тот день мой план был предельно простым:<br/><br/>Выпить кофе.<br/><br/>Не сказать ничего глупого.<br/><br/>И спокойно вернуться домой.<br/><br/>С последним пунктом возникли некоторые сложности ❤️</span></span></button><p class="hint">Нажми на фотографию — там кое-что есть ♡</p><div class="letter-panel"><p>Я ведь тогда ещё не знал, чем закончится наша встреча.</p><p>Не знал, сколько мест мы посетим, сколько фотографий сделаем и сколько раз будем смеяться над какой-нибудь полной ерундой.</p><p>Но одну вещь помню точно.</p><p>Мне очень не хотелось, чтобы тот день заканчивался.</p></div><button class="btn" data-next>А теперь к доказательствам →</button></div><button aria-label="Секретная записка" class="secret two" data-secret="1">♥</button></section>
+<section aria-label="Улики нашего счастья 📸" class="screen" data-screen="3"><div class="content"><button class="back" data-back>← Назад</button><div class="eyebrow">Seven little proofs</div><h2>Улики нашего счастья 📸</h2><p class="subtitle">Всё началось с одной чашки кофе.<br/><br/>А потом ситуация окончательно вышла из-под контроля.<br/><br/>Вот вещественные доказательства.</p><p class="hint">Нажимай на фотографии — у каждой есть своя история</p><div class="gallery" id="gallery"></div><p class="serif" style="font-size:1.4rem">Странно, правда?<br/><br/>Все эти моменты совершенно разные.<br/><br/>Но у них есть кое-что общее.</p><div class="actions"><button class="btn" data-next>Кажется, я догадываюсь… ❤️</button><button class="btn secondary" data-return-final hidden>Вернуться к финалу →</button></div></div><button aria-label="Секретная записка" class="secret one" data-secret="2">♥</button></section>
+<section aria-label="Знаешь, что странно?" class="screen" data-screen="4"><div class="content narrow"><button class="back" data-back>← Назад</button><div class="eyebrow">A little honesty</div><h2>Знаешь, что странно?</h2><div class="letter-panel paragraphs"><p>Я помню не столько само море, сколько то, как мы смеялись по дороге.</p><p>Не красивый стол на годовщину, а как долго мы решали, куда поставить торт.</p><p>Не то, насколько удачным получилось печенье, а твоё лицо, когда ты увидела меня всего в муке.</p><p>И даже не тот первый кофе.</p><p>Я помню, как смотрел на тебя и пытался придумать ещё один вопрос.</p><p>Просто чтобы наша встреча продлилась хоть немного дольше.</p><p>Наверное, тогда я уже начал кое-что понимать.</p></div><button class="btn" data-next>И что же ты понял? ❤️</button></div><button aria-label="Секретная записка" class="secret two" data-secret="3">♥</button></section>
+<section aria-label="Я люблю тебя, Анна" class="screen confession" data-screen="5"><div class="content narrow"><button class="back" data-back>← Назад</button><div aria-hidden="true" class="glow-heart">♥</div><div class="confession-lines"><p>С тех пор прошло немало времени…</p><p>Мы научились путешествовать вместе…</p><p>Делить последний кусочек торта. Иногда.</p></div><h1>Я люблю тебя, Анна ❤️</h1><div class="final-words"><p>И знаешь, что мне особенно нравится?</p><p>Что даже после всех наших приключений я всё ещё могу волноваться рядом с тобой.</p><p>Например, когда собираюсь предложить что-то особенное.</p><p>И сегодня у меня к тебе именно такое предложение.</p><p>Я хочу снова пригласить тебя на первое свидание.</p><p>Да-да. Ещё одно.</p><p>Только теперь я уже точно знаю, какую девушку хочу впечатлить ❤️</p></div><div class="actions"><button class="btn" data-next>Ну что, пойдём на свидание? 💌</button></div></div><button aria-label="Секретная записка" class="secret one" data-secret="4">♥</button></section>
+<section aria-label="Наше первое свидание. Версия 2.0 ❤️" class="screen" data-screen="6"><div class="content"><button class="back" data-back>← Назад</button><div class="eyebrow">First date · Take two</div><h2>Наше первое свидание. Версия 2.0 ❤️</h2><p class="subtitle">Представим, что мы встретились вчера.<br/><br/>Я немного волнуюсь, а ты делаешь вид, что ничего не замечаешь.<br/><br/>Куда я могу пригласить тебя на наше новое первое свидание?</p><div aria-label="Выбери один вариант свидания" class="choices" role="group"><button aria-pressed="false" class="choice" data-choice="home"><span class="icon">🍿</span><strong>Домашний кинотеатр</strong><small>Плед, любимая еда и фильм, который мы будем выбирать дольше, чем смотреть.<br/><br/>Но у меня есть план получше: просто обнять тебя и никуда не торопиться.</small></button><button aria-pressed="false" class="choice" data-choice="coffee"><span class="icon">☕</span><strong>Всё началось с кофе</strong><small>Давай найдём уютную кофейню и попробуем повторить наше первое свидание.<br/><br/>Только на этот раз я хотя бы знаю, что тебе заказать.</small></button><button aria-pressed="false" class="choice" data-choice="surprise"><span class="icon">✨</span><strong>Секретный маршрут</strong><small>Место назначения пока засекречено.<br/><br/>Скажу только одно: я готовил это не ради красивого места, а ради твоей улыбки.</small></button></div><label class="confirm"><input id="confirmed" type="checkbox"/><span>Я выбираю наше следующее приключение ❤️</span></label><div aria-live="polite" class="status" id="choice-status" role="status"></div><div class="actions"><button class="btn" id="confirm-choice">💌 Подтвердить выбор</button><button class="btn secondary" hidden id="already-final">Перейти к финалу →</button></div></div><button aria-label="Секретная записка" class="secret two" data-secret="5">♥</button></section>
+<section aria-label="Наша история продолжается" class="screen" data-screen="7"><div class="content narrow"><div class="eyebrow">The end? Never.</div><div aria-hidden="true" class="ending-decoration">✦ ♡ ✦</div><h1>TO BE CONTINUED… ❤️</h1><h2 style="font-size:clamp(1.5rem,3vw,2.4rem)">Кажется, у нас снова назначено первое свидание</h2><div class="letter-panel" id="ending-letter"></div><div class="actions"><button class="btn secondary" id="see-gallery">📸 Ещё раз посмотреть наши моменты</button><button class="btn" id="restart">↻ Начать сначала</button></div><p class="footer-note">С любовью, Максим ♡</p></div><button aria-label="Секретная записка" class="secret one" data-secret="6">♥</button></section>
+</main><div aria-live="polite" class="toast" id="toast" role="status"></div>
+<script>
+"use strict";
+const photos=[
+  {
+    "src": "images/photo-01.jpg",
+    "caption": "14 апреля 2024 года.\n\nТогда я ещё не знал, что одна чашка кофе может настолько изменить планы на жизнь.",
+    "alt": "Анна и Максим знакомятся в уютной кофейне",
+    "position": "center"
+  },
+  {
+    "src": "images/photo-02.jpg",
+    "caption": "20 апреля 2024 года.\n\nЯ старательно делал вид, что совсем не волнуюсь. Получалось, кажется, не очень.",
+    "alt": "Первое свидание Анны и Максима в весеннем парке",
+    "position": "center"
+  },
+  {
+    "src": "images/photo-03.jpg",
+    "caption": "Лето 2024 года.\n\nОдна из сотни наших фотографий. На остальных мы либо смеёмся, либо пытаемся перестать.",
+    "alt": "Летнее совместное селфи Анны и Максима в городе",
+    "position": "center"
+  },
+  {
+    "src": "images/photo-04.jpg",
+    "caption": "Август 2024 года.\n\nПланировали маленький пикник. Еды взяли так, будто собирались прожить у озера неделю.",
+    "alt": "Анна и Максим на пикнике у озера",
+    "position": "center"
+  },
+  {
+    "src": "images/photo-05.jpg",
+    "caption": "12 октября 2024 года.\n\nНаше первое совместное море. Теперь мне трудно представить путешествие, в котором нет тебя.",
+    "alt": "Анна и Максим у моря в первом совместном путешествии",
+    "position": "center"
+  },
+  {
+    "src": "images/photo-06.jpg",
+    "caption": "Декабрь 2024 года.\n\nВыяснили, что совместная готовка укрепляет отношения. А внешний вид печенья — не всегда.",
+    "alt": "Анна и Максим готовят печенье на домашней кухне",
+    "position": "center"
+  },
+  {
+    "src": "images/photo-07.jpg",
+    "caption": "14 апреля 2025 года.\n\nГод спустя мы снова сидели рядом. И мне всё так же не хотелось, чтобы этот вечер заканчивался.",
+    "alt": "Анна и Максим отмечают первую годовщину за праздничным столом",
+    "position": "center"
+  }
+];
+const secrets=[
+  "Маленький секрет: в тот день я пришёл раньше и делал вид, что просто очень люблю кофе.",
+  "На первом свидании я несколько раз смотрел на часы. Не потому, что хотел уйти. Наоборот.",
+  "У меня есть любимая фотография из нашей истории. Та, на которой ты не замечаешь, что я смотрю на тебя.",
+  "Я иногда вспоминаю совершенно случайные наши разговоры. Особенно те, после которых мы смеялись до слёз.",
+  "Вообще-то я хотел пригласить тебя на свидание ещё несколько экранов назад. Но решил сначала показать, почему.",
+  "Совершенно секретно: я буду счастлив любому варианту. Даже если мы просто пойдём гулять без всякого плана.",
+  "Кажется, одна чашка кофе оказалась лучшим вложением в моей жизни. И я готов повторить эксперимент ❤️"
+];
+const endings={
+  "home": [
+    "Ну что, свидание назначено! 🍿",
+    "Я беру на себя организацию вечера.",
+    "С тебя — только хорошее настроение. Хотя и без него приходи, разберёмся.",
+    "Фильм мы, скорее всего, будем выбирать минут сорок.",
+    "Потом кто-нибудь обязательно скажет: «Давай просто что-нибудь включим».",
+    "Но знаешь что?",
+    "Это всё равно будет один из моих любимых вечеров.",
+    "Потому что рядом будешь ты.",
+    "Люблю тебя, Анна ❤️"
+  ],
+  "coffee": [
+    "Ну вот. Мы снова идём на первое свидание ☕",
+    "Помнишь, как всё начиналось?",
+    "Две чашки кофе. Немного неловкости. И парень, который совершенно не хотел уходить.",
+    "На этот раз я обещаю вести себя увереннее.",
+    "Хотя, если честно, никаких гарантий.",
+    "У тебя всё ещё получается заставлять меня волноваться.",
+    "До встречи на нашем свидании, любимая ❤️"
+  ],
+  "surprise": [
+    "Кажется, кое-кто только что согласился на небольшую авантюру! ✨",
+    "Место встречи пока останется секретом.",
+    "Время и подробности я расскажу отдельно.",
+    "Но одну вещь могу раскрыть прямо сейчас.",
+    "В тот день, когда мы познакомились, я даже не представлял, сколько счастливых воспоминаний нам предстоит создать.",
+    "И теперь мне хочется добавить к ним ещё одно.",
+    "Надеюсь, ты готова ❤️"
+  ]
+};
+const STORAGE_KEY="love-story.demo.coffee.v1";
+const STORY_START=new Date(2024,3,14).getTime();
+const newId=()=>globalThis.crypto?.randomUUID?.()||"story-"+Date.now()+"-"+Math.random().toString(36).slice(2);
+const fresh=()=>({screen:1,choice:null,confirmed:false,sent:false,completedId:null,runId:newId()});
+let state=fresh(),transitioning=false,toastTimer;
+try{
+  const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||"null");
+  if(saved&&Number.isInteger(saved.screen)&&saved.screen>=1&&saved.screen<=7&&typeof saved.runId==="string"&&saved.runId){
+    state={...fresh(),screen:saved.screen,runId:saved.runId};
+    state.choice=Object.hasOwn(endings,saved.choice)?saved.choice:null;
+    state.confirmed=Boolean(state.choice)&&saved.confirmed===true;
+    state.sent=state.confirmed&&saved.sent===true&&saved.completedId===state.runId;
+    state.completedId=state.sent?state.runId:null;
+    if(state.screen===7&&!state.sent)state.screen=6;
+  }
+}catch{state=fresh()}
+const persist=()=>{try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state))}catch{}};
+const $=selector=>document.querySelector(selector);
+const screens=[...document.querySelectorAll(".screen")];
+function toast(message){const el=$("#toast");el.textContent=message;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),4000)}
+function showScreen(n){
+  if(n<1||n>7||transitioning)return;
+  if(n===7&&(!state.sent||!state.confirmed||!Object.hasOwn(endings,state.choice)))return;
+  state.screen=n;persist();
+  screens.forEach(el=>{const active=Number(el.dataset.screen)===n;el.classList.toggle("active",active);el.setAttribute("aria-hidden",String(!active));el.inert=!active});
+  $("#progress").textContent=String(n).padStart(2,"0")+" / 07";
+  $("#already-final").hidden=!state.sent;
+  $("[data-return-final]").hidden=!state.sent;
+  $("#confirm-choice").hidden=state.sent;
+  $("#confirmed").checked=state.confirmed;
+  $("#confirmed").disabled=state.sent;
+  document.querySelectorAll("[data-choice]").forEach(el=>{const selected=el.dataset.choice===state.choice;el.classList.toggle("selected",selected);el.setAttribute("aria-pressed",String(selected));el.disabled=state.sent});
+  const letter=$("#ending-letter");letter.replaceChildren();
+  for(const line of endings[state.choice]||[]){const p=document.createElement("p");p.textContent=line;letter.append(p)}
+  $("#choice-status").textContent="";
+  window.scrollTo({top:0,behavior:"instant"});
+}
+function nextScreen(){showScreen(state.screen+1)}
+function previousScreen(){if(state.screen===3&&state.sent){showScreen(7);return}showScreen(state.screen-1)}
+function resetStory(){
+  state=fresh();clearTimeout(toastTimer);$("#toast").classList.remove("show");
+  $("#envelope").classList.remove("open");
+  document.querySelectorAll(".flipped").forEach(el=>{el.classList.remove("flipped");el.setAttribute("aria-pressed","false")});
+  showScreen(1);
+}
+function addPhotoHandling(frame){const img=frame.querySelector("img");img.addEventListener("load",()=>{if(img.naturalWidth)frame.classList.add("has-image")});img.addEventListener("error",()=>frame.classList.remove("has-image"));if(img.complete&&img.naturalWidth)frame.classList.add("has-image")}
+addPhotoHandling($("#main-frame"));
+const gallery=$("#gallery");
+photos.forEach((photo,i)=>{
+  const card=document.createElement("button");card.className="photo-card";card.type="button";card.setAttribute("aria-label","Перевернуть фото "+(i+1)+". "+photo.alt);card.setAttribute("aria-pressed","false");
+  const inner=document.createElement("span");inner.className="flip-inner";
+  const front=document.createElement("span");front.className="flip-face";
+  const frame=document.createElement("span");frame.className="photo-frame";
+  const placeholder=document.createElement("span");placeholder.className="placeholder";
+  const emoji=document.createElement("span");emoji.textContent="♡";placeholder.append(emoji,document.createTextNode("Наш момент №"+(i+1)));
+  const img=document.createElement("img");img.src=photo.src;img.alt=photo.alt;img.loading="lazy";img.width=1122;img.height=1402;img.style.objectPosition=photo.position;
+  frame.append(placeholder,img);front.append(frame);
+  const back=document.createElement("span");back.className="flip-face flip-back";back.textContent=photo.caption;
+  inner.append(front,back);card.append(inner);gallery.append(card);addPhotoHandling(frame);
+});
+document.addEventListener("click",event=>{
+  const flip=event.target.closest(".photo-card");if(flip){flip.classList.toggle("flipped");flip.setAttribute("aria-pressed",String(flip.classList.contains("flipped")))}
+  if(event.target.closest("[data-next]"))nextScreen();
+  if(event.target.closest("[data-back]"))previousScreen();
+  const secret=event.target.closest("[data-secret]");if(secret)toast(secrets[Number(secret.dataset.secret)]);
+  const choice=event.target.closest("[data-choice]");
+  if(choice&&!state.sent){state.choice=state.choice===choice.dataset.choice?null:choice.dataset.choice;state.confirmed=false;$("#confirmed").checked=false;persist();document.querySelectorAll("[data-choice]").forEach(el=>{const selected=el.dataset.choice===state.choice;el.classList.toggle("selected",selected);el.setAttribute("aria-pressed",String(selected))});$("#choice-status").textContent=""}
+});
+$("#confirmed").addEventListener("change",event=>{if(state.sent)return;state.confirmed=event.target.checked;persist();$("#choice-status").textContent=""});
+$("#open-letter").addEventListener("click",()=>{
+  if(transitioning)return;
+  transitioning=true;$("#envelope").classList.add("open");$("#open-letter").disabled=true;
+  setTimeout(()=>{transitioning=false;$("#open-letter").disabled=false;showScreen(2)},window.matchMedia("(prefers-reduced-motion: reduce)").matches?80:900);
+});
+$("#see-gallery").addEventListener("click",()=>showScreen(3));
+$("[data-return-final]").addEventListener("click",()=>showScreen(7));
+$("#already-final").addEventListener("click",()=>showScreen(7));
+$("#restart").addEventListener("click",resetStory);
+function declension(n,forms){const v=n%100;return v>=11&&v<=14?forms[2]:n%10===1?forms[0]:n%10>=2&&n%10<=4?forms[1]:forms[2]}
+function updateCounter(){
+  const seconds=Math.max(0,Math.floor((Date.now()-STORY_START)/1000));
+  const values={days:Math.floor(seconds/86400),hours:Math.floor(seconds%86400/3600),minutes:Math.floor(seconds%3600/60),seconds:seconds%60};
+  const forms={days:["день","дня","дней"],hours:["час","часа","часов"],minutes:["минута","минуты","минут"],seconds:["секунда","секунды","секунд"]};
+  for(const[key,value]of Object.entries(values)){$("#count-"+key).textContent=value;$("#label-"+key).textContent=declension(value,forms[key])}
+}
+updateCounter();setInterval(updateCounter,1000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)updateCounter()});
+$("#confirm-choice").addEventListener("click",()=>{
+  if(state.sent)return;
+  if(!Object.hasOwn(endings,state.choice)){toast("Выбери, пожалуйста, один вариант вечера ❤️");return}
+  if(!state.confirmed){toast("Подтверди свой выбор галочкой ❤️");return}
+  // The choice is final only in this browser. No network delivery is performed.
+  state.sent=true;state.completedId=state.runId;persist();showScreen(7);
+});
+showScreen(state.screen);
+</script>
+</body></html>
